@@ -1,0 +1,4 @@
+minio
+pillow
+imageio
+imageio-ffmpeg
